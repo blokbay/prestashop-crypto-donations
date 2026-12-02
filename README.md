@@ -21,3 +21,11 @@ The module page lists the donations with date, amount, purpose, optional email, 
 Amounts in USD, EUR, GBP, CHF, JPY, CAD, AUD, SGD, HKD or AED; the donor pays in crypto at the current exchange rate. Bitcoin is offered from the equivalent of 100 USD.
 
 License: MIT (see LICENSE).
+
+## Test mode
+
+In the Blokbay dashboard ([Payments on your site](https://blokbay.com/dashboard/gateway)) turn on Test mode. It is off by default and turns off on its own after 24 hours. While it is on, the payments your site creates are test payments: the payment page says TEST, shows no address or QR code and has a "Simulate payment" button, which sends your site the usual payment.paid webhook with "test": true. No money moves and no fee is charged.
+
+Warning: while test mode is on, real donations on your site can also be completed without any payment. Turn it off before you go back to real sales.
+
+A real payment of 1 USD with USDC on Polygon or Base also stays available, for a few cents of network fee.
