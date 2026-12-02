@@ -17,7 +17,6 @@ $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_075902e73ccea99448d2051
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_111082bb18b636c4493e0370dce09f00'] = 'बटन का टेक्स्ट';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_98d8bb8d1f52e350e107a47428cc6e21'] = 'Blokbay डैशबोर्ड में जाँचें';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_b1b75814b3e8a30331358e9e84c95748'] = 'हर webhook पर जाँची जाती है।';
-$_MODULE['<{blokbaydonations}prestashop>blokbaydonations_2b965fa8dc8dfc8c04967ccb592d7489'] = 'Blokbay डैशबोर्ड में "आपकी साइट पर पेमेंट" में अपनी कुंजियाँ बनाएँ: %s';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_80b83100850767a8547b201350827440'] = 'क्रिप्टो दान';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_ad78266c39ffa8a24b74c13ce6448c8e'] = 'क्रिप्टो दान अभी उपलब्ध नहीं हैं।';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_386c339d37e737a436499d423a77df0c'] = 'मुद्रा';
@@ -42,6 +41,7 @@ $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_d6b28b56fc4ddfcf9a181bc
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_783a85832533266a8699864b66296c76'] = 'समय पर भुगतान नहीं हुआ';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_f7369e886f53fa76dc57a52c23ffe28c'] = 'एक उद्देश्य टेक्स्ट के रूप में दिखता है। कॉमा से अलग कई उद्देश्य एक सूची बन जाते हैं, जिसमें से दानदाता चुनता है।';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_f3281b521907ebf444e548e25e9f5dcd'] = 'हर Blokbay खाते के लिए एक ही वेबहुक URL: Blokbay क्रिप्टो भुगतान मॉड्यूल का URL (%s) रहने दें। इस मॉड्यूल के भुगतान भी वहीं से पढ़े जाते हैं।';
+$_MODULE['<{blokbaydonations}prestashop>blokbaydonations_bb4ccf2e4dd67b05a20c1655e881cdbe'] = '%s की सेटिंग खोलें';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_4cf5c834c8c05edec414c66b87f7749e'] = 'दूसरी राशि (%s)';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_e0010a0a1a3259ab5c06a19bad532851'] = 'भुगतान हो गया';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_222d81dc99992ef62c4bc77326dfe685'] = 'अपने वॉलेट या एक्सचेंज से USDT, USDC, ETH, BTC या SOL में भुगतान करें। आपका दान सीधे हमारे वॉलेट में आता है।';
@@ -65,11 +65,11 @@ $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_53c35a7563230bb456e9d27
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_2c4f354c7ecaadd2a8d144b51af1b491'] = 'क्रिप्टो पेमेंट नहीं बन सका। कृपया बाद में कोशिश करें।';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_405e94121990a0ab3ebf6cd34cd01dee'] = 'दान पूरा नहीं हुआ। आप जब चाहें फिर से कोशिश कर सकते हैं।';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_5a961ba2193e87f7b3dfe0c43ef415ec'] = 'पेज की समय-सीमा खत्म हो गई थी। कृपया फिर से कोशिश करें।';
+$_MODULE['<{blokbaydonations}prestashop>blokbaydonations_f027d2032df7e3fd5ea1f47f368eec98'] = 'यह मॉड्यूल किसी अन्य Blokbay मॉड्यूल (%s) के Blokbay कनेक्शन का उपयोग करता है: अपना खाता वहीं एक बार कनेक्ट या दोबारा कनेक्ट करें, सभी के लिए।';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_b78a3223503896721cca1303f776159b'] = 'शीर्षक';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_bec92df7ec86245d5b7922c9005f68ea'] = 'थीम या CMS पेज में ब्लॉक दिखाने के लिए {widget name=\'blokbaydonations\'} या हुक displayBlokbayDonate जोड़ें।';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_37deb350a04993b28b74d00b422b834e'] = 'बहुत ज़्यादा कोशिशें। कुछ मिनट रुककर फिर कोशिश करें।';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_1b0ffaae3973401f71cd000ab9f7856e'] = 'लेन-देन';
-$_MODULE['<{blokbaydonations}prestashop>blokbaydonations_28991cce552a9967cbd58f91bd0b3798'] = 'Blokbay क्रिप्टो भुगतान मॉड्यूल की कुंजियाँ इस्तेमाल हो रही हैं।';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_8b36249c00d04fa8cf0ee475d1e21078'] = 'भुगतान का इंतज़ार';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_953ae48f78d4ab5a30089b327bc5582b'] = 'Webhook साइनिंग सीक्रेट';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_93cba07454f06a4a960172bbd6e2a435'] = 'हाँ';

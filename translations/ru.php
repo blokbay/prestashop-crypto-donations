@@ -17,7 +17,6 @@ $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_075902e73ccea99448d2051
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_111082bb18b636c4493e0370dce09f00'] = 'Текст кнопки';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_98d8bb8d1f52e350e107a47428cc6e21'] = 'Проверь в панели Blokbay';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_b1b75814b3e8a30331358e9e84c95748'] = 'Проверяется при каждом webhook.';
-$_MODULE['<{blokbaydonations}prestashop>blokbaydonations_2b965fa8dc8dfc8c04967ccb592d7489'] = 'Создай ключи в панели Blokbay, «Платежи на твоём сайте»: %s';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_80b83100850767a8547b201350827440'] = 'Крипто-пожертвования';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_ad78266c39ffa8a24b74c13ce6448c8e'] = 'Пожертвования в криптовалюте пока недоступны.';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_386c339d37e737a436499d423a77df0c'] = 'Валюта';
@@ -42,6 +41,7 @@ $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_d6b28b56fc4ddfcf9a181bc
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_783a85832533266a8699864b66296c76'] = 'Не оплачено вовремя';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_f7369e886f53fa76dc57a52c23ffe28c'] = 'Одно назначение показывается текстом. Несколько назначений через запятую превращаются в список, из которого жертвователь выбирает.';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_f3281b521907ebf444e548e25e9f5dcd'] = 'Один URL вебхука на аккаунт Blokbay: оставьте URL модуля криптоплатежей Blokbay (%s). Платежи этого модуля тоже считываются оттуда.';
+$_MODULE['<{blokbaydonations}prestashop>blokbaydonations_bb4ccf2e4dd67b05a20c1655e881cdbe'] = 'Открыть настройки %s';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_4cf5c834c8c05edec414c66b87f7749e'] = 'Другая сумма (%s)';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_e0010a0a1a3259ab5c06a19bad532851'] = 'Оплачено';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_222d81dc99992ef62c4bc77326dfe685'] = 'Оплати в USDT, USDC, ETH, BTC или SOL из своего кошелька или с биржи. Твоё пожертвование поступает прямо на наш кошелёк.';
@@ -65,11 +65,11 @@ $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_53c35a7563230bb456e9d27
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_2c4f354c7ecaadd2a8d144b51af1b491'] = 'Не удалось создать криптоплатёж. Попробуй позже.';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_405e94121990a0ab3ebf6cd34cd01dee'] = 'Пожертвование не завершено. Можно попробовать снова в любое время.';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_5a961ba2193e87f7b3dfe0c43ef415ec'] = 'Срок действия страницы истёк. Попробуй ещё раз.';
+$_MODULE['<{blokbaydonations}prestashop>blokbaydonations_f027d2032df7e3fd5ea1f47f368eec98'] = 'Этот модуль использует подключение к Blokbay другого модуля Blokbay (%s): подключите или переподключите аккаунт там, один раз для всех.';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_b78a3223503896721cca1303f776159b'] = 'Заголовок';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_bec92df7ec86245d5b7922c9005f68ea'] = 'Чтобы показать блок в теме или на CMS-странице, добавьте {widget name=\'blokbaydonations\'} или хук displayBlokbayDonate.';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_37deb350a04993b28b74d00b422b834e'] = 'Слишком много попыток. Подожди несколько минут и попробуй снова.';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_1b0ffaae3973401f71cd000ab9f7856e'] = 'Транзакция';
-$_MODULE['<{blokbaydonations}prestashop>blokbaydonations_28991cce552a9967cbd58f91bd0b3798'] = 'Используются ключи модуля криптоплатежей Blokbay.';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_8b36249c00d04fa8cf0ee475d1e21078'] = 'Ожидает оплаты';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_953ae48f78d4ab5a30089b327bc5582b'] = 'Секрет подписи webhook';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_93cba07454f06a4a960172bbd6e2a435'] = 'Да';

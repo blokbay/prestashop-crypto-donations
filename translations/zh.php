@@ -17,7 +17,6 @@ $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_075902e73ccea99448d2051
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_111082bb18b636c4493e0370dce09f00'] = '按钮文字';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_98d8bb8d1f52e350e107a47428cc6e21'] = '请在 Blokbay 控制台查看';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_b1b75814b3e8a30331358e9e84c95748'] = '每次 webhook 都会校验。';
-$_MODULE['<{blokbaydonations}prestashop>blokbaydonations_2b965fa8dc8dfc8c04967ccb592d7489'] = '在 Blokbay 控制台的“在你的网站收款”中创建密钥：%s';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_80b83100850767a8547b201350827440'] = '加密货币捐款';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_ad78266c39ffa8a24b74c13ce6448c8e'] = '加密货币捐款暂不可用。';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_386c339d37e737a436499d423a77df0c'] = '货币';
@@ -42,6 +41,7 @@ $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_d6b28b56fc4ddfcf9a181bc
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_783a85832533266a8699864b66296c76'] = '未按时支付';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_f7369e886f53fa76dc57a52c23ffe28c'] = '一个用途会显示为文字。多个用途用逗号分隔后会变成列表，由捐款人选择。';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_f3281b521907ebf444e548e25e9f5dcd'] = '每个 Blokbay 账户只有一个 Webhook URL：请保留 Blokbay 加密货币支付模块的 URL（%s）。本模块的付款也会从那里读取。';
+$_MODULE['<{blokbaydonations}prestashop>blokbaydonations_bb4ccf2e4dd67b05a20c1655e881cdbe'] = '打开 %s 的设置';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_4cf5c834c8c05edec414c66b87f7749e'] = '其他金额（%s）';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_e0010a0a1a3259ab5c06a19bad532851'] = '已支付';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_222d81dc99992ef62c4bc77326dfe685'] = '用 USDT、USDC、ETH、BTC 或 SOL 从你的钱包或交易所付款。你的捐款直接到达我们的钱包。';
@@ -65,11 +65,11 @@ $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_53c35a7563230bb456e9d27
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_2c4f354c7ecaadd2a8d144b51af1b491'] = '无法创建加密货币付款，请稍后再试。';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_405e94121990a0ab3ebf6cd34cd01dee'] = '捐款没有完成。你可以随时再试。';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_5a961ba2193e87f7b3dfe0c43ef415ec'] = '页面已过期，请重试。';
+$_MODULE['<{blokbaydonations}prestashop>blokbaydonations_f027d2032df7e3fd5ea1f47f368eec98'] = '此模块使用另一个 Blokbay 模块（%s）的 Blokbay 连接：请在那里连接或重新连接您的账户，一次即可适用于所有模块。';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_b78a3223503896721cca1303f776159b'] = '标题';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_bec92df7ec86245d5b7922c9005f68ea'] = '要在主题或 CMS 页面中显示该区块，请添加 {widget name=\'blokbaydonations\'} 或钩子 displayBlokbayDonate。';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_37deb350a04993b28b74d00b422b834e'] = '尝试次数过多，请等几分钟再试。';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_1b0ffaae3973401f71cd000ab9f7856e'] = '交易';
-$_MODULE['<{blokbaydonations}prestashop>blokbaydonations_28991cce552a9967cbd58f91bd0b3798'] = '正在使用 Blokbay 加密货币支付模块的密钥。';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_8b36249c00d04fa8cf0ee475d1e21078'] = '等待付款';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_953ae48f78d4ab5a30089b327bc5582b'] = 'Webhook 签名密钥';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_93cba07454f06a4a960172bbd6e2a435'] = '是';

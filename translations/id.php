@@ -17,7 +17,6 @@ $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_075902e73ccea99448d2051
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_111082bb18b636c4493e0370dce09f00'] = 'Teks tombol';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_98d8bb8d1f52e350e107a47428cc6e21'] = 'Periksa di dasbor Blokbay';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_b1b75814b3e8a30331358e9e84c95748'] = 'Diperiksa di setiap webhook.';
-$_MODULE['<{blokbaydonations}prestashop>blokbaydonations_2b965fa8dc8dfc8c04967ccb592d7489'] = 'Buat kunci kamu di dasbor Blokbay, "Pembayaran di situs kamu": %s';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_80b83100850767a8547b201350827440'] = 'Donasi kripto';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_ad78266c39ffa8a24b74c13ce6448c8e'] = 'Donasi kripto belum tersedia.';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_386c339d37e737a436499d423a77df0c'] = 'Mata uang';
@@ -42,6 +41,7 @@ $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_d6b28b56fc4ddfcf9a181bc
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_783a85832533266a8699864b66296c76'] = 'Tidak dibayar tepat waktu';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_f7369e886f53fa76dc57a52c23ffe28c'] = 'Satu tujuan ditampilkan sebagai teks. Beberapa tujuan, dipisah koma, menjadi daftar yang bisa dipilih donatur.';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_f3281b521907ebf444e548e25e9f5dcd'] = 'Satu URL webhook per akun Blokbay: pertahankan URL modul pembayaran kripto Blokbay (%s). Pembayaran modul ini juga dibaca dari sana.';
+$_MODULE['<{blokbaydonations}prestashop>blokbaydonations_bb4ccf2e4dd67b05a20c1655e881cdbe'] = 'Buka pengaturan %s';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_4cf5c834c8c05edec414c66b87f7749e'] = 'Nominal lain (%s)';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_e0010a0a1a3259ab5c06a19bad532851'] = 'Dibayar';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_222d81dc99992ef62c4bc77326dfe685'] = 'Bayar dengan USDT, USDC, ETH, BTC, atau SOL dari wallet atau exchange kamu. Donasimu langsung masuk ke wallet kami.';
@@ -65,11 +65,11 @@ $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_53c35a7563230bb456e9d27
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_2c4f354c7ecaadd2a8d144b51af1b491'] = 'Pembayaran kripto tidak bisa dibuat. Silakan coba lagi nanti.';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_405e94121990a0ab3ebf6cd34cd01dee'] = 'Donasi belum selesai. Kamu bisa mencoba lagi kapan saja.';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_5a961ba2193e87f7b3dfe0c43ef415ec'] = 'Halaman sudah kedaluwarsa. Silakan coba lagi.';
+$_MODULE['<{blokbaydonations}prestashop>blokbaydonations_f027d2032df7e3fd5ea1f47f368eec98'] = 'Modul ini memakai koneksi Blokbay dari modul Blokbay lain (%s): hubungkan atau hubungkan ulang akun Anda di sana, sekali untuk semua.';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_b78a3223503896721cca1303f776159b'] = 'Judul';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_bec92df7ec86245d5b7922c9005f68ea'] = 'Untuk menampilkan blok di tema atau halaman CMS, tambahkan {widget name=\'blokbaydonations\'} atau hook displayBlokbayDonate.';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_37deb350a04993b28b74d00b422b834e'] = 'Terlalu banyak percobaan. Tunggu beberapa menit lalu coba lagi.';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_1b0ffaae3973401f71cd000ab9f7856e'] = 'Transaksi';
-$_MODULE['<{blokbaydonations}prestashop>blokbaydonations_28991cce552a9967cbd58f91bd0b3798'] = 'Memakai kunci dari modul pembayaran kripto Blokbay.';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_8b36249c00d04fa8cf0ee475d1e21078'] = 'Menunggu pembayaran';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_953ae48f78d4ab5a30089b327bc5582b'] = 'Rahasia tanda tangan webhook';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_93cba07454f06a4a960172bbd6e2a435'] = 'Ya';

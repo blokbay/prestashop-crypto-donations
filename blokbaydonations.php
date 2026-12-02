@@ -13,6 +13,7 @@ if (!defined('_PS_VERSION_')) {
 
 require_once __DIR__ . '/classes/BlokbayDonationsApi.php';
 require_once __DIR__ . '/classes/BlokbayDonationsBridge.php';
+require_once __DIR__ . '/classes/BlokbayDonationsConnect.php';
 require_once __DIR__ . '/classes/BlokbayDonationsForm.php';
 
 use PrestaShop\PrestaShop\Core\Module\WidgetInterface;
@@ -26,6 +27,7 @@ class Blokbaydonations extends Module implements WidgetInterface
 {
     public const PREFIX = 'BLOKBAYDONATIONS';
     public const CONF = [
+        'BLOKBAYDONATIONS_CONNECTED', 'BLOKBAYDONATIONS_WEBHOOK_SEEN', 'BLOKBAYDONATIONS_COINS', 'BLOKBAYDONATIONS_CONNECT_STATUS', 'BLOKBAYDONATIONS_CONNECT_STATE',
         'BLOKBAYDONATIONS_SECRET_KEY', 'BLOKBAYDONATIONS_PUBLIC_KEY', 'BLOKBAYDONATIONS_WEBHOOK_SECRET', 'BLOKBAYDONATIONS_BASE_URL',
         'BLOKBAYDONATIONS_CURRENCY', 'BLOKBAYDONATIONS_AMOUNTS', 'BLOKBAYDONATIONS_ALLOW_CUSTOM', 'BLOKBAYDONATIONS_MIN', 'BLOKBAYDONATIONS_MAX',
         'BLOKBAYDONATIONS_PURPOSES', 'BLOKBAYDONATIONS_TITLE', 'BLOKBAYDONATIONS_BUTTON', 'BLOKBAYDONATIONS_THANKS', 'BLOKBAYDONATIONS_ASK_EMAIL',
@@ -40,7 +42,7 @@ class Blokbaydonations extends Module implements WidgetInterface
     {
         $this->name = 'blokbaydonations';
         $this->tab = 'payments_gateways';
-        $this->version = '1.0.0';
+        $this->version = '1.1.0';
         $this->author = 'Blokbay';
         $this->need_instance = 0;
         $this->bootstrap = true;
@@ -196,7 +198,7 @@ class Blokbaydonations extends Module implements WidgetInterface
                 'other' => sprintf($this->t('Other amount (%s)'), $cfg['currency']),
                 'purpose' => $this->t('Purpose'),
                 'email' => $this->t('Email (optional)'),
-                'note' => $this->t('Pay with USDT, USDC, ETH, BTC or SOL from your wallet or an exchange. Your donation goes straight to our wallet.'),
+                'note' => BlokbayDonationsBridge::onlyMyCoins(self::PREFIX, $this->t('Pay with USDT, USDC, ETH, BTC or SOL from your wallet or an exchange. Your donation goes straight to our wallet.')),
                 'not_ready' => $this->t('Crypto donations are not available yet.'),
             ],
         ]];
@@ -396,6 +398,7 @@ class Blokbaydonations extends Module implements WidgetInterface
         if (!$v['ok']) {
             return $shared ? null : [400, $v['error']];
         }
+        Configuration::updateValue(self::PREFIX . '_WEBHOOK_SEEN', (string) time());
         if ($v['event']['type'] === 'ping') {
             return $shared ? null : [200, 'pong'];
         }
@@ -487,17 +490,13 @@ class Blokbaydonations extends Module implements WidgetInterface
 
     public function getContent()
     {
+        BlokbayDonationsBridge::connectActions($this, self::PREFIX, 'prestashop-donations');
         $out = '';
         if (Tools::isSubmit('submitBlokbaydonations')) {
             $this->saveSettings($_POST);
             $out .= $this->displayConfirmation($this->t('Settings saved.'));
         }
-        $k = $this->keys();
-        if ($k['secret'] === '') {
-            $out .= $this->displayWarning(sprintf($this->t('Create your keys in the Blokbay dashboard, "Payments on your site": %s'), 'https://blokbay.com/dashboard/gateway'));
-        } elseif (!$k['own']) {
-            $out .= $this->displayConfirmation($this->t('Using the keys of the Blokbay crypto payments module.'));
-        }
+        $out .= BlokbayDonationsBridge::connectHtml($this, self::PREFIX);
         $webhook = $this->context->link->getModuleLink($this->name, 'webhook', [], true);
         $gatewayWebhook = Module::isInstalled('blokbay') ? $this->context->link->getModuleLink('blokbay', 'webhook', [], true) : '';
         $currencies = [];
@@ -512,10 +511,6 @@ class Blokbaydonations extends Module implements WidgetInterface
                 . ' ' . sprintf($this->t('Donation page: %s'), $this->context->link->getModuleLink($this->name, 'donate', [], true))
                 . ' ' . $this->t('To show the block in a theme or a CMS page, add {widget name=\'blokbaydonations\'} or the hook displayBlokbayDonate.'),
             'input' => [
-                ['type' => 'text', 'label' => $this->t('Secret key'), 'name' => 'BLOKBAYDONATIONS_SECRET_KEY', 'desc' => $this->t('Leave the three keys empty to use the keys already saved in the Blokbay crypto payments module.')],
-                ['type' => 'text', 'label' => $this->t('Public key'), 'name' => 'BLOKBAYDONATIONS_PUBLIC_KEY', 'desc' => $this->t('Checked on every webhook.')],
-                ['type' => 'text', 'label' => $this->t('Webhook signing secret'), 'name' => 'BLOKBAYDONATIONS_WEBHOOK_SECRET', 'desc' => $this->t('Saved. Leave empty to keep it.')],
-                ['type' => 'text', 'label' => $this->t('API address'), 'name' => 'BLOKBAYDONATIONS_BASE_URL', 'desc' => $this->t('Leave as it is.')],
                 ['type' => 'select', 'label' => $this->t('Currency'), 'name' => 'BLOKBAYDONATIONS_CURRENCY', 'desc' => $this->t('Donors pay in crypto at the current exchange rate.'), 'options' => ['query' => $currencies, 'id' => 'id', 'name' => 'name']],
                 ['type' => 'text', 'label' => $this->t('Suggested amounts'), 'name' => 'BLOKBAYDONATIONS_AMOUNTS', 'desc' => $this->t('Separated by commas, up to 8. Example: 10,25,50,100')],
                 ['type' => 'switch', 'label' => $this->t('Custom amount'), 'name' => 'BLOKBAYDONATIONS_ALLOW_CUSTOM', 'is_bool' => true, 'desc' => $this->t('Let donors type their own amount'), 'values' => [['id' => 'c_on', 'value' => 1, 'label' => $this->t('Yes')], ['id' => 'c_off', 'value' => 0, 'label' => $this->t('No')]]],
@@ -527,6 +522,18 @@ class Blokbaydonations extends Module implements WidgetInterface
                 ['type' => 'textarea', 'label' => $this->t('Thank-you message'), 'name' => 'BLOKBAYDONATIONS_THANKS', 'lang' => true, 'desc' => $this->t('Shown to the donor after the payment. Leave empty for the default message.')],
                 ['type' => 'switch', 'label' => $this->t('Donor email'), 'name' => 'BLOKBAYDONATIONS_ASK_EMAIL', 'is_bool' => true, 'desc' => $this->t('Show an optional email field'), 'values' => [['id' => 'e_on', 'value' => 1, 'label' => $this->t('Yes')], ['id' => 'e_off', 'value' => 0, 'label' => $this->t('No')]]],
                 ['type' => 'switch', 'label' => $this->t('Show on the home page'), 'name' => 'BLOKBAYDONATIONS_HOME', 'is_bool' => true, 'values' => [['id' => 'h_on', 'value' => 1, 'label' => $this->t('Yes')], ['id' => 'h_off', 'value' => 0, 'label' => $this->t('No')]]],
+            ],
+            'submit' => ['title' => $this->t('Save')],
+        ]];
+        list($advancedTitle, $advancedNote) = BlokbayDonationsBridge::connectCore(self::PREFIX)->advanced();
+        $formKeys = ['form' => [
+            'legend' => ['title' => $advancedTitle],
+            'description' => $advancedNote,
+            'input' => [
+                ['type' => 'text', 'label' => $this->t('Secret key'), 'name' => 'BLOKBAYDONATIONS_SECRET_KEY', 'desc' => $this->t('Leave the three keys empty to use the keys already saved in the Blokbay crypto payments module.')],
+                ['type' => 'text', 'label' => $this->t('Public key'), 'name' => 'BLOKBAYDONATIONS_PUBLIC_KEY', 'desc' => $this->t('Checked on every webhook.')],
+                ['type' => 'text', 'label' => $this->t('Webhook signing secret'), 'name' => 'BLOKBAYDONATIONS_WEBHOOK_SECRET', 'desc' => $this->t('Saved. Leave empty to keep it.')],
+                ['type' => 'text', 'label' => $this->t('API address'), 'name' => 'BLOKBAYDONATIONS_BASE_URL', 'desc' => $this->t('Leave as it is.')],
             ],
             'submit' => ['title' => $this->t('Save')],
         ]];
@@ -568,6 +575,6 @@ class Blokbaydonations extends Module implements WidgetInterface
             't' => ['title' => $this->t('Crypto donations'), 'none' => $this->t('No crypto donations yet.'), 'date' => $this->t('Date'), 'amount' => $this->t('Amount'), 'purpose' => $this->t('Purpose'), 'email' => $this->t('Email'), 'status' => $this->t('Status'), 'tx' => $this->t('Transaction'), 'paid' => $this->t('Paid')],
         ]]);
 
-        return $out . $helper->generateForm([$form]) . $this->display(__FILE__, 'views/templates/admin/list.tpl');
+        return $out . $helper->generateForm([$form, $formKeys]) . $this->display(__FILE__, 'views/templates/admin/list.tpl');
     }
 }

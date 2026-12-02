@@ -17,7 +17,6 @@ $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_075902e73ccea99448d2051
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_111082bb18b636c4493e0370dce09f00'] = 'Text der Schaltfläche';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_98d8bb8d1f52e350e107a47428cc6e21'] = 'Im Blokbay-Dashboard prüfen';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_b1b75814b3e8a30331358e9e84c95748'] = 'Wird bei jedem Webhook geprüft.';
-$_MODULE['<{blokbaydonations}prestashop>blokbaydonations_2b965fa8dc8dfc8c04967ccb592d7489'] = 'Erstelle deine Schlüssel im Blokbay-Dashboard unter „Zahlungen auf deiner Website“: %s';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_80b83100850767a8547b201350827440'] = 'Krypto-Spenden';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_ad78266c39ffa8a24b74c13ce6448c8e'] = 'Krypto-Spenden sind noch nicht verfügbar.';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_386c339d37e737a436499d423a77df0c'] = 'Währung';
@@ -42,6 +41,7 @@ $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_d6b28b56fc4ddfcf9a181bc
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_783a85832533266a8699864b66296c76'] = 'Nicht rechtzeitig bezahlt';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_f7369e886f53fa76dc57a52c23ffe28c'] = 'Ein Zweck wird als Text angezeigt. Mehrere Zwecke, durch Kommas getrennt, werden zu einer Liste, aus der der Spender wählt.';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_f3281b521907ebf444e548e25e9f5dcd'] = 'Eine Webhook-URL pro Blokbay-Konto: Behalte die URL des Blokbay-Moduls für Krypto-Zahlungen (%s). Auch die Zahlungen dieses Moduls werden dort gelesen.';
+$_MODULE['<{blokbaydonations}prestashop>blokbaydonations_bb4ccf2e4dd67b05a20c1655e881cdbe'] = 'Einstellungen von %s öffnen';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_4cf5c834c8c05edec414c66b87f7749e'] = 'Anderer Betrag (%s)';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_e0010a0a1a3259ab5c06a19bad532851'] = 'Bezahlt';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_222d81dc99992ef62c4bc77326dfe685'] = 'Zahle mit USDT, USDC, ETH, BTC oder SOL aus deiner Wallet oder von einer Börse. Deine Spende geht direkt an unsere Wallet.';
@@ -65,11 +65,11 @@ $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_53c35a7563230bb456e9d27
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_2c4f354c7ecaadd2a8d144b51af1b491'] = 'Die Krypto-Zahlung konnte nicht erstellt werden. Bitte versuche es später erneut.';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_405e94121990a0ab3ebf6cd34cd01dee'] = 'Die Spende wurde nicht abgeschlossen. Du kannst es jederzeit erneut versuchen.';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_5a961ba2193e87f7b3dfe0c43ef415ec'] = 'Die Seite war abgelaufen. Bitte versuche es erneut.';
+$_MODULE['<{blokbaydonations}prestashop>blokbaydonations_f027d2032df7e3fd5ea1f47f368eec98'] = 'Dieses Modul nutzt die Blokbay-Verbindung eines anderen Blokbay-Moduls (%s): Verbinden oder verbinden Sie Ihr Konto dort, einmal für alle.';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_b78a3223503896721cca1303f776159b'] = 'Titel';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_bec92df7ec86245d5b7922c9005f68ea'] = 'Um den Block in einem Theme oder einer CMS-Seite anzuzeigen, füge {widget name=\'blokbaydonations\'} oder den Hook displayBlokbayDonate hinzu.';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_37deb350a04993b28b74d00b422b834e'] = 'Zu viele Versuche. Bitte warte ein paar Minuten und versuche es erneut.';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_1b0ffaae3973401f71cd000ab9f7856e'] = 'Transaktion';
-$_MODULE['<{blokbaydonations}prestashop>blokbaydonations_28991cce552a9967cbd58f91bd0b3798'] = 'Es werden die Schlüssel des Blokbay-Moduls für Krypto-Zahlungen verwendet.';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_8b36249c00d04fa8cf0ee475d1e21078'] = 'Wartet auf Zahlung';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_953ae48f78d4ab5a30089b327bc5582b'] = 'Signatur-Secret des Webhooks';
 $_MODULE['<{blokbaydonations}prestashop>blokbaydonations_93cba07454f06a4a960172bbd6e2a435'] = 'Ja';

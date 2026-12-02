@@ -11,7 +11,7 @@ The form only sends which suggested amount the donor chose, or the custom amount
 
 ## Install
 1. Back office > Modules > Module Manager > **Upload a module** > `blokbay-crypto-donations-prestashop.zip` (folder `blokbaydonations`).
-2. **Configure**: keys (empty = those of the Blokbay crypto payments module `blokbay`), currency, suggested amounts, custom amount, minimum and maximum, purposes, texts (per language), email field, block on the home page.
+2. **Configure**: click **Connect with Blokbay** (or start with just a wallet and an email): keys and webhook are set up for you; with the Blokbay crypto payments module or another Blokbay module already connected this page shows the status of that account and the keys are shared (API keys by hand under Advanced settings). Then currency, suggested amounts, custom amount, minimum and maximum, purposes, texts (per language), email field, block on the home page.
 3. Webhook: one URL per Blokbay account. With the `blokbay` module keep its URL; otherwise set the URL shown on the module page.
 4. Show the block: on the home page (option), on the donation page `/module/blokbaydonations/donate`, or anywhere with `{widget name='blokbaydonations'}` or the hook `displayBlokbayDonate`.
 
