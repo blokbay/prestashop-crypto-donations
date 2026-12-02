@@ -1,5 +1,7 @@
 # Blokbay Crypto Donations for PrestaShop (1.7.6 to 9.x)
 
+> **Decentralized crypto payment gateway** by [Blokbay](https://blokbay.com/crypto-payment-gateway): non-custodial, each payment is settled on the blockchain and goes straight to your own wallet, never to a Blokbay wallet. The 1% fee is withheld in the same transaction.
+
 **All Blokbay crypto payment plugins and guides: https://blokbay.com/crypto-payment-gateway#plugins**
 
 A "Donate in crypto" block and page for any PrestaShop shop: suggested amounts, a custom amount between a minimum and a maximum, an optional purpose and email, then a thank-you message. Donors pay in USDT, USDC, ETH, BTC or SOL from a wallet or an exchange; each donation goes straight to your wallet. Blokbay never holds the funds and withholds a fixed 1% per donation. No monthly cost, no documents to send.
