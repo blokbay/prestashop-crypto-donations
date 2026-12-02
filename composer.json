@@ -1,0 +1,49 @@
+{
+    "name": "blokbay/prestashop-crypto-donations",
+    "description": "Blokbay Crypto Donations for PrestaShop: donate block and page with suggested and custom amounts, paid in USDT, USDC, ETH, BTC or SOL straight to the wallet of the organization. Fixed 1% per donation.",
+    "type": "prestashop-module",
+    "license": "MIT",
+    "keywords": [
+        "prestashop",
+        "prestashop-module",
+        "donations",
+        "donate button",
+        "nonprofit",
+        "crypto payments",
+        "usdt",
+        "usdc",
+        "bitcoin",
+        "non-custodial"
+    ],
+    "homepage": "https://blokbay.com/crypto-payment-gateway/prestashop",
+    "authors": [
+        {
+            "name": "Blokbay",
+            "email": "mail@blokbay.com",
+            "homepage": "https://blokbay.com"
+        }
+    ],
+    "support": {
+        "email": "mail@blokbay.com",
+        "docs": "https://blokbay.com/docs/api",
+        "source": "https://github.com/blokbay/prestashop-crypto-donations"
+    },
+    "require": {
+        "php": ">=7.1",
+        "ext-curl": "*",
+        "ext-json": "*",
+        "composer/installers": "^1.0 || ^2.0"
+    },
+    "autoload": {
+        "classmap": [
+            "blokbaydonations.php",
+            "classes/"
+        ]
+    },
+    "extra": {
+        "installer-name": "blokbaydonations"
+    },
+    "config": {
+        "prepend-autoloader": false
+    }
+}

@@ -1,0 +1,21 @@
+# Blokbay Crypto Donations for PrestaShop (1.7.6 to 9.x)
+
+**All Blokbay crypto payment plugins and guides: https://blokbay.com/crypto-payment-gateway#plugins**
+
+A "Donate in crypto" block and page for any PrestaShop shop: suggested amounts, a custom amount between a minimum and a maximum, an optional purpose and email, then a thank-you message. Donors pay in USDT, USDC, ETH, BTC or SOL from a wallet or an exchange; each donation goes straight to your wallet. Blokbay never holds the funds and withholds a fixed 1% per donation. No monthly cost, no documents to send.
+
+## Safe amounts
+The form only sends which suggested amount the donor chose, or the custom amount; the module takes the amount, the currency and the purposes from its settings, checks the custom amount against the minimum and the maximum, and protects the form with a token. A light limit stops more than 5 new donations from the same address in 10 minutes. Webhooks are signed (HMAC SHA-256, 5 minute tolerance) and the amount and currency are checked before a donation is marked paid.
+
+## Install
+1. Back office > Modules > Module Manager > **Upload a module** > `blokbay-crypto-donations-prestashop.zip` (folder `blokbaydonations`).
+2. **Configure**: keys (empty = those of the Blokbay crypto payments module `blokbay`), currency, suggested amounts, custom amount, minimum and maximum, purposes, texts (per language), email field, block on the home page.
+3. Webhook: one URL per Blokbay account. With the `blokbay` module keep its URL; otherwise set the URL shown on the module page.
+4. Show the block: on the home page (option), on the donation page `/module/blokbaydonations/donate`, or anywhere with `{widget name='blokbaydonations'}` or the hook `displayBlokbayDonate`.
+
+## In the back office
+The module page lists the donations with date, amount, purpose, optional email, status (waiting for payment, paid, not paid in time, to check) and blockchain transaction, with the paid total per currency. No order and no customer account are created.
+
+Amounts in USD, EUR, GBP, CHF, JPY, CAD, AUD, SGD, HKD or AED; the donor pays in crypto at the current exchange rate. Bitcoin is offered from the equivalent of 100 USD.
+
+License: MIT (see LICENSE).

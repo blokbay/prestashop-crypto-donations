@@ -1,0 +1,5 @@
+.blokbaydonations{padding:1.25rem;margin:1rem 0}
+.blokbaydonations-amounts{display:flex;flex-wrap:wrap;gap:.5rem;margin:.5rem 0 1rem}
+.blokbaydonations-amount{border:1px solid #ccc;border-radius:4px;padding:.4rem .8rem;cursor:pointer;margin:0}
+.blokbaydonations-field{display:block;margin:0 0 .75rem;max-width:22rem}
+.blokbaydonations-note{margin:.75rem 0 0;color:#666}
