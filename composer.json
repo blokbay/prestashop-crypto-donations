@@ -1,6 +1,6 @@
 {
     "name": "blokbay/prestashop-crypto-donations",
-    "description": "Blokbay Crypto Donations for PrestaShop: donate block and page with suggested and custom amounts, paid in USDT, USDC, ETH, BTC or SOL straight to the wallet of the organization. Fixed 1% per donation.",
+    "description": "Crypto donations for PrestaShop by Blokbay, a decentralized crypto payment gateway: accept USDT, USDC, ETH, BTC and SOL straight to your own wallet.",
     "type": "prestashop-module",
     "license": "MIT",
     "keywords": [
@@ -13,7 +13,8 @@
         "usdt",
         "usdc",
         "bitcoin",
-        "non-custodial"
+        "non-custodial",
+        "decentralized crypto payment gateway"
     ],
     "homepage": "https://blokbay.com/crypto-payment-gateway/prestashop",
     "authors": [
