@@ -1,6 +1,6 @@
 {
     "name": "blokbay/prestashop-crypto-donations",
-    "description": "Crypto donations for PrestaShop by Blokbay, a decentralized crypto payment gateway: accept USDT, USDC, ETH, BTC and SOL straight to your own wallet.",
+    "description": "Decentralized Crypto Payment Gateway. Crypto donations for PrestaShop by Blokbay, a decentralized crypto payment gateway: accept USDT, USDC, ETH, BTC and SOL straight to your own wallet.",
     "type": "prestashop-module",
     "license": "MIT",
     "keywords": [
